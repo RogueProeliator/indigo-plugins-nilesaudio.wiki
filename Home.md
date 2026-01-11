@@ -44,6 +44,4 @@ Advanced:
 - Use the menu option to `Upgrade legacy zone devices to dimmer type` to convert `nilesAudioZone` devices to `nilesAudioZoneDimmer` (preserves states and properties).
 - The plugin provides a menu to send arbitrary commands to the receiver for debugging or advanced operations.
 
-If you'd like, I can also add updated screenshots and example configurations to the wiki.
-
 ```
